@@ -1,0 +1,278 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : '4e7a872f84c311d5e4ed817683b3a847',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4e7a872f84c311d5e4ed817683b3a847/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षाबंधन की शुभकामनाएँ</title>
+    <!-- गूगल फ़ॉन्ट्स -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-start: #141e30;
+            --bg-end: #243b55;
+            --container-bg: rgba(0, 0, 0, 0.2);
+            --gold-color: #ffd700;
+            --light-gold: #fde68a;
+            --text-light: #f0f0f0;
+            --whatsapp-green: #25D366;
+            --whatsapp-glow: rgba(37, 211, 102, 0.7);
+        }
+
+        body {
+            font-family: 'Tiro Devanagari Hindi', serif;
+            background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+            display: flex;
+            /* लेआउट को वर्टिकल बनाने के लिए */
+            flex-direction: column;
+            /* कंटेंट को ऊपर, बीच और नीचे रखने के लिए */
+            justify-content: space-between; 
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 10px; /* थोड़ा पैडिंग */
+            box-sizing: border-box;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        #fireworks-canvas {
+            position: fixed; /* Fixed ताकि स्क्रॉल करने पर भी न हिले */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        /* विज्ञापन बैनर के लिए स्टाइल */
+        .ad-banner {
+            width: 468px;
+            height: 60px;
+            background-color: rgba(0, 0, 0, 0.2);
+            border: 1px dashed var(--gold-color);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            z-index: 3; /* शुभकामना कार्ड के ऊपर */
+            flex-shrink: 0; /* इसे सिकुड़ने से रोकें */
+            max-width: 100%; /* मोबाइल के लिए */
+        }
+
+        .container {
+            background-color: var(--container-bg);
+            backdrop-filter: blur(12px);
+            padding: 35px;
+            border: 4px solid transparent;
+            border-image: linear-gradient(145deg, var(--gold-color), var(--light-gold), var(--gold-color)) 1;
+            box-shadow: 0 10px 60px rgba(0, 0, 0, 0.5);
+            max-width: 500px;
+            width: 100%;
+            z-index: 2;
+            position: relative;
+            border-radius: 10px; 
+            margin: 15px 0; /* ऊपर और नीचे मार्जिन */
+        }
+
+        #rakhi-gif {
+            max-width: 170px;
+            margin-bottom: 25px;
+            border-radius: 50%;
+            border: 4px solid var(--gold-color);
+            box-shadow: 0 0 25px var(--gold-color);
+        }
+
+        h1 {
+            font-family: 'Lobster', cursive;
+            color: white;
+            margin-bottom: 5px;
+            font-size: clamp(3em, 8vw, 4em);
+            text-shadow: 0 0 15px var(--gold-color);
+        }
+
+        .sender-name {
+            color: var(--light-gold);
+            font-size: clamp(1.6em, 5vw, 2.2em);
+            font-weight: 500;
+            margin-top: 5px;
+            animation: fadeInScale 1.5s ease-in-out;
+        }
+
+        @keyframes fadeInScale {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        .form-container {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px dashed var(--gold-color);
+        }
+        
+        p {
+            color: var(--text-light);
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        #nameInput {
+            width: calc(100% - 24px);
+            padding: 12px;
+            border: 2px solid rgba(255, 215, 0, 0.5);
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+            border-radius: 10px;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+        #nameInput:focus {
+            outline: none;
+            border-color: var(--gold-color);
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+        }
+        
+        #whatsapp-share-btn {
+            background-color: var(--whatsapp-green);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 14px 28px;
+            font-size: 1.2em;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: all 0.3s ease-in-out;
+            animation: pulse-glow 2.5s infinite ease-in-out;
+        }
+
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 15px 0px var(--whatsapp-glow); }
+            50% { box-shadow: 0 0 25px 5px var(--whatsapp-glow); }
+            100% { box-shadow: 0 0 15px 0px var(--whatsapp-glow); }
+        }
+
+        #whatsapp-share-btn:hover {
+            transform: translateY(-4px);
+            animation-play-state: paused;
+            box-shadow: 0 8px 30px 2px var(--whatsapp-glow) !important;
+        }
+
+        #whatsapp-share-btn svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+
+        /* मोबाइल के लिए विज्ञापन बैनर को एडजस्ट करें */
+        @media (max-width: 480px) {
+            .ad-banner {
+                width: 100%;
+                height: 50px; /* मोबाइल पर थोड़ी छोटी हाइट */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ऊपर का विज्ञापन बैनर -->
+    <div class="ad-banner top-banner">
+        <script type="text/javascript">
+	atOptions = {
+		'key' : '4e7a872f84c311d5e4ed817683b3a847',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4e7a872f84c311d5e4ed817683b3a847/invoke.js"></script>
+    </div>
+
+    <canvas id="fireworks-canvas"></canvas>
+    
+    <!-- मुख्य शुभकामना कार्ड -->
+    <div class="container">
+        <div id="greeting-container"></div>
+        <img id="rakhi-gif" src="rakhi.gif" alt="राखी एनीमेशन">
+        <div class="form-container">
+            <p>अपना नाम लिखें और दोस्तों को शेयर करें।</p>
+            <input type="text" id="nameInput" placeholder="अपना नाम यहाँ लिखें...">
+            <button id="whatsapp-share-btn" onclick="generateAndShare('whatsapp')">
+                <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.35 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.36 21.82 12.04 21.82H12.05C17.5 21.82 21.95 17.37 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM16.47 14.34C16.22 14.22 15.06 13.68 14.82 13.59C14.58 13.51 14.41 13.46 14.24 13.7C14.07 13.95 13.56 14.54 13.4 14.71C13.24 14.88 13.08 14.9 12.83 14.78C12.58 14.66 11.67 14.35 10.6 13.49C9.77 12.82 9.24 12.03 9.09 11.78C8.95 11.53 9.06 11.42 9.18 11.3C9.28 11.19 9.41 11.03 9.54 10.88C9.67 10.73 9.73 10.62 9.85 10.37C9.97 10.12 9.91 9.92 9.84 9.79C9.77 9.67 9.26 8.44 9.05 7.92C8.84 7.4 8.62 7.46 8.46 7.45H8.08C7.91 7.45 7.64 7.51 7.42 7.73C7.2 7.95 6.6 8.49 6.6 9.64C6.6 10.78 7.45 11.87 7.57 12.02C7.69 12.16 9.04 14.38 11.23 15.25C13.04 15.84 13.46 15.81 13.8 15.75C14.18 15.67 15.06 15.18 15.28 14.61C15.5 14.04 15.5 13.59 15.43 13.46C15.11 13.22 14.86 13.1C14.62 12.98 14.28 13.17 14.11 13.42C13.6 14.01 13.44 14.18C13.28 14.35 12.87 14.25C12.62 14.13 11.71 13.82 10.64 12.96C9.81 12.29 9.28 11.5 9.13 11.25C8.99 11 9.1 10.89 9.22 10.77C9.71 10.2 9.85 10.37 9.97 10.12C10.01 9.92 9.84 9.79C9.77 9.67 9.26 8.44 9.05 7.92C8.84 7.4 8.62 7.46 8.46 7.45H8.08C7.91 7.45 7.64 7.51 7.42 7.73C7.2 7.95 6.6 8.49 6.6 9.64C6.6 10.78 7.45 11.87 7.57 12.02C7.69 12.16 9.04 14.38 11.23 15.25C11.8 15.49 12.23 15.62 12.55 15.71C13.04 15.84 13.46 15.81 13.8 15.75C14.18 15.67 15.06 15.18 15.28 14.61C15.5 14.04 15.5 13.59 15.43 13.46C15.36 13.34 15.11 13.22 14.86 13.1Z"></path></svg>
+                शेयर करें
+            </button>
+        </div>
+    </div>
+
+    <!-- नीचे का विज्ञापन बैनर -->
+    <div class="ad-banner bottom-banner">
+        <script type="text/javascript">
+	atOptions = {
+		'key' : '4e7a872f84c311d5e4ed817683b3a847',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4e7a872f84c311d5e4ed817683b3a847/invoke.js"></script>
+    </div>
+
+    <script>
+        // आतिशबाज़ी का जावास्क्रिप्ट (कोई बदलाव नहीं)
+        const canvas = document.getElementById('fireworks-canvas');
+        const ctx = canvas.getContext('2d');
+        let fireworks = [], particles = [], animationRunning = false;
+        function setupCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        function randomColor() { const c=['#FFD700', '#FFFFFF', '#00BFFF', '#7DF9FF', '#FDE68A']; return c[Math.floor(Math.random()*c.length)]; }
+        class Firework { constructor() { this.x = Math.random() * canvas.width; this.y = canvas.height; this.targetY = Math.random() * (canvas.height / 2.5); this.color = randomColor(); } update() { this.y -= 10; if (this.y < this.targetY) { const particleCount = Math.random() * 200 + 200; for (let i = 0; i < particleCount; i++) particles.push(new Particle(this.x, this.y, this.color)); return true; } return false; } draw() { ctx.beginPath(); ctx.arc(this.x, this.y, 4, 0, Math.PI * 2); ctx.fillStyle = this.color; ctx.shadowColor=this.color; ctx.shadowBlur=10; ctx.fill(); ctx.shadowBlur=0;} }
+        class Particle { constructor(x, y, color) { this.x = x; this.y = y; this.color = color; this.angle = Math.random() * Math.PI * 2; this.speed = Math.random() * 12 + 2; this.friction = 0.96; this.gravity = 1.2; this.alpha = 1; this.decay = Math.random() * 0.03 + 0.015; } update() { this.speed *= this.friction; this.x += Math.cos(this.angle) * this.speed; this.y += Math.sin(this.angle) * this.speed + this.gravity; this.alpha -= this.decay; return this.alpha <= this.decay; } draw() { ctx.beginPath(); ctx.arc(this.x, this.y, 2, 0, Math.PI * 2); ctx.globalAlpha = this.alpha; ctx.fillStyle = this.color; ctx.fill(); ctx.globalAlpha=1; } }
+        function startFireworksAnimation() { if(animationRunning) return; animationRunning = true; setupCanvas(); window.addEventListener('resize', setupCanvas); function launch() { if (fireworks.length < 10) fireworks.push(new Firework()); } setInterval(launch, 300); function animate() { ctx.fillStyle = 'rgba(20, 30, 48, 0.15)'; ctx.fillRect(0, 0, canvas.width, canvas.height); fireworks = fireworks.filter(f => !f.update()); particles = particles.filter(p => !p.update()); fireworks.forEach(f => f.draw()); particles.forEach(p => p.draw()); requestAnimationFrame(animate); } animate(); }
+
+        // पेज का मुख्य लॉजिक (कोई बदलाव नहीं)
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            const greetingContainer = document.getElementById('greeting-container');
+
+            if (senderName) {
+                greetingContainer.innerHTML = `<h1>Happy Rakshabandhan</h1><h2 class="sender-name">आपको ${decodeURIComponent(senderName)} की तरफ से!</h2>`;
+                startFireworksAnimation();
+            } else {
+                greetingContainer.innerHTML = '<h1>रक्षाबंधन की शुभकामनाएँ</h1>';
+            }
+        };
+
+        function generateAndShare(platform) {
+            const name = document.getElementById('nameInput').value.trim();
+            if (name === "") { alert("शेयर करने से पहले कृपया अपना नाम दर्ज करें!"); return; }
+            const baseUrl = window.location.href.split('?')[0];
+            const newLink = `${baseUrl}?name=${encodeURIComponent(name)}`;
+            const shareMessage = `💖✨ *Happy Rakshabandhan!* ✨💖\n\nआपको *${name}* की तरफ से यह विशेष शुभकामना संदेश भेजा गया है।\n\nइसे खोलने के लिए नीचे दिए गए लिंक पर क्लिक करें:\n👇👇👇\n${newLink}`;
+
+            if (platform === 'whatsapp') {
+                window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareMessage)}`, '_blank');
+            }
+        }
+    </script>
+
+</body>
+</html>
